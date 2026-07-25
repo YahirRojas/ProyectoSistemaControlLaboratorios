@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Logo centrado -->
+
+    <!-- Círculo debajo del logo -->
+    <FrameLayout
+        android:layout_width="146dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.992"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/logoUppue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/logouppuepequenio" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/circulo"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:translationX="-110dp"
+        android:translationY="-35dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/circulo_morado"/>
+    </FrameLayout>
+
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="204dp"
+        android:layout_marginEnd="64dp"
+        android:fontFamily="@font/noto_sans_gujarati_bold"
+        android:text="Iniciar sesión"
+        android:textColor="@color/titulos"
+        android:textSize="46sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtRegistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="23dp"
+        android:fontFamily="@font/manrope_medium"
+        android:text="¿No tienes cuenta? Regístrate"
+        android:textSize="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTitulo" />
+
+    <!-- EditText con borde y fondo -->
+
+    <TextView
+        android:id="@+id/txtRestablecer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="17dp"
+        android:layout_marginEnd="23dp"
+        android:fontFamily="@font/manrope_medium"
+        android:text="¿Olvidaste tu contraseña? Restablecer"
+        android:textSize="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtContra" />
+
+    <EditText
+        android:id="@+id/txtCorreo"
+        android:layout_width="326dp"
+        android:layout_height="55dp"
+        android:fontFamily="@font/manrope_medium"
+        android:inputType="textEmailAddress"
+        android:hint="Correo electrónico"
+        android:textColor="#000000"
+        android:textColorHint="#999999"
+        android:background="@drawable/edit_text_borde"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintTop_toBottomOf="@+id/txtRegistro"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <EditText
+        android:id="@+id/txtContra"
+        android:layout_width="326dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="29dp"
+        android:background="@drawable/edit_text_borde"
+        android:fontFamily="@font/manrope_medium"
+        android:hint="Contraseña"
+
+        android:inputType="textPassword"
+        android:paddingStart="16dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#999999"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtCorreo" />
+
+
+    <!-- Círculo a la derecha y abajo con imagen que sobresale -->
+    <Button
+        android:id="@+id/btnAcceder"
+        android:layout_width="156dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="204dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/MoradoOficial"
+        android:fontFamily="@font/manrope_medium"
+        android:text="Acceder"
+        android:textColor="#FFFFFF"
+        android:textSize="18dp"
+        app:icon="@drawable/acceder"
+        app:iconGravity="textEnd"
+        app:iconPadding="8dp"
+        app:iconTint="#FFFFFF"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtRestablecer" />
+
+    <FrameLayout
+        android:id="@+id/circuloDerechaAbajo"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="-30dp"
+        android:layout_marginEnd="-20dp">
+
+        <!-- Círculo de fondo -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/circulo_morado" />
+
+        <!-- Imagen que sobresale del círculo -->
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="255dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:src="@drawable/imagenmascotas"
+            android:translationX="12dp"
+            android:translationY="0dp" />
+
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
